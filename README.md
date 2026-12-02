@@ -123,7 +123,7 @@ Sistemas y ciberseguridad para Linux en una sola herramienta: menú visual en la
 <td width="50%" valign="top">
 
 ### 🗝️ Keystone
-<img src="https://img.shields.io/badge/versi%C3%B3n-v0.1.1-0e75b6?style=flat-square" alt="versión: v0.1.1"/> <img src="https://img.shields.io/badge/estado-en_desarrollo-f0a500?style=flat-square" alt="estado: en desarrollo"/> <img src="https://img.shields.io/badge/repo-privado-555?style=flat-square&logo=github" alt="repo: privado"/> <img src="https://img.shields.io/badge/actualizado-nov_2026-30363d?style=flat-square" alt="actualizado: nov 2026"/>
+<img src="https://img.shields.io/badge/versi%C3%B3n-v0.1.1-0e75b6?style=flat-square" alt="versión: v0.1.1"/> <img src="https://img.shields.io/badge/estado-en_desarrollo-f0a500?style=flat-square" alt="estado: en desarrollo"/> <img src="https://img.shields.io/badge/repo-privado-555?style=flat-square&logo=github" alt="repo: privado"/> <img src="https://img.shields.io/badge/actualizado-dic_2026-30363d?style=flat-square" alt="actualizado: dic 2026"/>
 
 Gestión web centralizada de Active Directory y, próximamente, Entra ID / Microsoft 365.
 
